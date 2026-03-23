@@ -1,0 +1,32 @@
+.tiitle {
+  color: yellow;
+}
+body {
+  background-color: #1a1a41;
+}
+.info {
+  color: white;
+}
+.lonkp {
+  color: yellow;
+  background-color: rgba(171, 171, 171, 0.42);
+  border-radius: 10px;
+}
+.evil {
+  width: 110px;
+  height: 130px;
+  border: 2px solid yellow;
+  border-radius: 15px;
+}
+.shaxsiy {
+  color: white;
+}
+.contain {
+  border: 2px solid yellow;
+  background-color: rgba(141, 141, 141, 0.349);
+  padding: 20px 0;
+  border-radius: 15px;
+}
+.lopo {
+  color: white;
+}
